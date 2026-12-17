@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide du supporter Corsaires</title>
+<meta name="claude:search" content="Guide mobile du supporter des Corsaires de Nantes, club de hockey sur glace de Division 1, à consulter en tribune via un QR code. On y trouve le point avant-match (classement, forme, face-à-face, forces et faiblesses), les effectifs des deux équipes avec une recherche par numéro, les règles et un lexique du hockey, un quiz, un bingo du match, le calendrier, les offres billetterie et groupes, la boutique et les infos pratiques de la patinoire. Style bleu nuit et cyan, typographie Montserrat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a1626;--bg2:#10223a;--deep:#05080d;--blue:#1d4f8c;--blue2:#2766b0;--cyan:#2ea3dc;--ink:#fff;--soft:#c9d5e3;--grey:#8fa2b8;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.m{font-family:Montserrat,sans-serif}
+h2{font-weight:900;font-size:clamp(32px,8vw,46px);line-height:1.02;margin:0 0 18px;text-transform:uppercase}
+h2 span{display:block;color:var(--cyan)}
+h3{font-weight:800;font-size:19px;margin:0 0 6px;line-height:1.2}
+p{margin:0 0 12px;color:var(--soft)}
+a{color:var(--cyan)}
+section{padding:44px 18px;max-width:760px;margin:0 auto}
+.band{background:var(--deep)}
+.band>section{padding-top:44px}
+.eyebrow{font:800 13px Montserrat;color:var(--cyan);margin-bottom:8px}
+/* hero */
+header{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;background:url(img/AM2_5282.jpg) center 30%/cover}
+header:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,38,.25),rgba(10,22,38,.6) 45%,var(--bg) 96%)}
+.hin{position:relative;padding:0 18px 30px;max-width:760px;margin:0 auto;width:100%}
+.crest{width:64px;height:64px;border-radius:50%;background:#fff;padding:3px;margin-bottom:16px}
+.vs{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:12px;font:900 clamp(32px,9.5vw,58px)/1 Montserrat;text-transform:uppercase}
+.vs i{font:900 italic 20px Montserrat;color:var(--cyan)}
+.when{font:800 16px Montserrat;margin-top:12px}
+.when b{color:var(--cyan)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(5,8,13,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font:800 14px Montserrat;color:#fff;text-decoration:none;padding:10px 13px;border-radius:30px;min-height:40px}
+nav a.on{background:var(--blue2)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card p:last-child{margin:0}
+.pic{width:100%;border-radius:10px;display:block;margin:6px 0 18px;aspect-ratio:16/9;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:30px;background:var(--cyan);color:var(--deep);font:800 15px Montserrat;text-decoration:none;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:2px solid var(--cyan)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+/* teams */
+.tabs{display:flex;background:var(--deep);border-radius:30px;padding:4px;margin-bottom:16px}
+.tabs button{flex:1;min-height:44px;border:0;border-radius:30px;background:none;color:#fff;font:800 15px Montserrat;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--blue2)}
+.find{display:flex;gap:10px;align-items:center;background:var(--blue);border-radius:10px;padding:14px;margin-bottom:18px}
+.find label{font:800 15px Montserrat;flex:1}
+.find input{width:84px;font:900 24px Montserrat;text-align:center;padding:8px;border-radius:8px;border:0;background:#fff;color:var(--deep)}
+#hit{margin:-8px 0 18px}
+.hit{display:flex;gap:10px;align-items:center;background:var(--bg2);border-left:5px solid var(--cyan);border-radius:8px;padding:10px 12px;margin-bottom:6px}
+.pos{font:800 13px Montserrat;color:var(--cyan);margin:18px 0 8px}
+.pl{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.pl .n{font:900 26px Montserrat;color:var(--cyan);text-align:center}
+.pl b{font:800 16px Montserrat;display:block;line-height:1.15}
+.pl small{color:var(--grey);font-size:13px}
+.pl .c{font:700 13px Montserrat;color:var(--grey);text-align:right}
+.staff{color:var(--soft);font-size:15px;margin-top:10px}
+/* rules */
+.rules{counter-reset:r}
+.rules .card h3{color:var(--cyan)}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{cursor:pointer;padding:15px 16px;font:800 16px Montserrat;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:44px}
+summary::after{content:"+";color:var(--cyan);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details>div{padding:0 16px 16px}
+.lex{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px}
+.lex dt{font:800 15px Montserrat;color:#fff}
+.lex dd{margin:0;color:var(--soft);font-size:15px}
+.gestes{width:100%;border-radius:8px;background:#fff}
+/* quiz */
+.q{margin-bottom:16px}
+.q .opts{display:grid;gap:8px;margin-top:8px}
+.q button{min-height:46px;text-align:left;padding:10px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:#fff;font:600 15px Inter;cursor:pointer}
+.q button.ok{background:#1c7a4a;border-color:#2fb36e}
+.q button.ko{background:#7a1c2c;border-color:#c33}
+.score{font:900 28px Montserrat;color:var(--cyan)}
+/* bingo */
+.bingo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.bingo button{aspect-ratio:1;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:#fff;font:700 11px/1.15 Montserrat;padding:4px;cursor:pointer;hyphens:auto;overflow-wrap:break-word}
+.bingo button.x{background:var(--cyan);color:var(--deep)}
+/* calendar */
+.cal{display:grid;gap:6px}
+.m-row{display:grid;grid-template-columns:80px 1fr auto;gap:10px;align-items:center;padding:10px 12px;border-radius:8px;background:var(--bg2)}
+.m-row.home{background:var(--blue)}
+.m-row.past{opacity:.45}
+.m-row.now{outline:3px solid var(--cyan)}
+.m-row .d{font:900 16px Montserrat}
+.m-row .t{font:800 14px Montserrat;color:var(--soft)}
+.legend{font-size:13px;color:var(--grey);margin-top:12px}
+.filt{display:flex;gap:8px;margin-bottom:12px}
+.filt button{min-height:40px;padding:6px 14px;border-radius:30px;border:2px solid var(--blue2);background:none;color:#fff;font:800 14px Montserrat;cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--blue2)}
+/* offers */
+.offer{border-left:5px solid var(--cyan)}
+.price{font:900 22px Montserrat;color:var(--cyan)}
+.contact{background:var(--blue);border-radius:12px;padding:20px}
+.contact .nm{font:900 24px Montserrat}
+.coach{background:var(--blue);border-radius:12px;padding:20px;margin-bottom:26px}
+.coach q{display:block;font:700 18px/1.5 Montserrat;color:#fff;quotes:"« " " »"}
+.coach .by{font:800 14px Montserrat;color:#cfe6f7;margin-top:12px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:22px}
+.big{background:var(--bg2);border-radius:10px;padding:14px;text-align:center}
+.big .v{font:900 40px/1 Montserrat;color:var(--cyan)}
+.big .l{font:700 13px Montserrat;color:var(--soft);margin-top:6px}
+.big.nan{border-top:5px solid var(--cyan)}.big.adv{border-top:5px solid #f2c230}
+.form{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0 4px}
+.form span{width:34px;height:34px;border-radius:6px;display:grid;place-items:center;font:900 13px Montserrat}
+.fV{background:#1c7a4a}.fP{background:#2a8f7e}.fp{background:#8a6d1f}.fD{background:#7a1c2c}
+.res{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.res .sc{font:900 16px Montserrat}
+.stand{width:100%;border-collapse:collapse;font:700 14px Montserrat}
+.stand td,.stand th{padding:8px 4px;text-align:center;border-bottom:1px solid var(--line)}
+.stand th{font-size:12px;color:var(--grey)}
+.stand td:nth-child(2),.stand th:nth-child(2){text-align:left}
+.stand tr.me td{background:var(--blue)}.stand tr.op td{background:rgba(242,194,48,.18)}
+.pm{display:grid;gap:10px}
+.pm h3{display:flex;gap:8px;align-items:center}
+.pm ul{margin:6px 0 0;padding-left:20px;color:var(--soft)}
+.pm li{margin-bottom:6px}
+.tag{display:inline-block;font:800 12px Montserrat;padding:3px 8px;border-radius:20px;background:#1c7a4a}
+.tag.m{background:#7a1c2c}
+footer{background:var(--deep);text-align:center;padding:40px 18px 60px;color:var(--grey);font-size:14px}
+footer img{width:72px;border-radius:50%;background:#fff;padding:3px}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.prod{display:flex;flex-direction:column;background:rgba(255,255,255,.06);border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;font-size:12.5px;line-height:1.25}
+.prod img{width:100%;aspect-ratio:4/5;object-fit:cover}.prod b{padding:8px 8px 2px}.prod .price{padding:0 8px 10px}
+.price{color:#2ea3dc;font-weight:800;font-family:Montserrat,sans-serif}
+.deal{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border:1px solid #2ea3dc;border-radius:10px}.deal span{font-size:13px;opacity:.8}.deal .btn{margin:0;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hin">
+    <img class="crest" src="img/nantes_logo.png" alt="Logo Corsaires de Nantes">
+    <div class="eyebrow">Guide du supporter · Division 1 · Saison 2026-2027</div>
+    <div class="vs"><span>Nantes</span><i>vs</i><span id="advName">Chambéry</span></div>
+    <div class="when" id="when">Samedi 19 décembre · <b>18h</b> · Patinoire du Petit Port</div>
+  </div>
+</header>
+
+<nav id="nav">
+  <a href="#avant-match">Avant-match</a><a href="#equipes">Équipes</a><a href="#regles">Règles</a><a href="#jeux">Jeux</a><a href="#calendrier">Calendrier</a><a href="#offres">Offres</a><a href="#boutique">Boutique</a><a href="#pratique">Pratique</a>
+</nav>
+
+<!-- AVANT-MATCH -->
+<section id="avant-match">
+  <div class="eyebrow">Avant la mise en glace</div>
+  <h2>Le point<span>avant-match</span></h2>
+  <div id="coach"></div>
+  <div class="duo" id="ranks"></div>
+  <h3>La forme du moment</h3>
+  <p style="font-size:14px">Les 5 derniers matchs, du plus ancien au plus récent. V victoire · VP victoire en prolongation ou aux tirs au but · DP défaite en prolongation ou aux tirs au but · D défaite.</p>
+  <div id="forms"></div>
+  <h3 style="margin-top:24px">Forces et faiblesses</h3>
+  <div class="pm" id="pm"></div>
+  <h3 style="margin-top:24px">Les derniers face-à-face</h3>
+  <div id="h2h"></div>
+  <details style="margin-top:18px"><summary>Tous les résultats des Corsaires cette saison</summary><div id="nanRes"></div></details>
+  <details><summary>Le classement complet de la D1</summary><div class="scroll"><table class="stand" id="stand"></table></div><p style="font-size:13px;margin-top:8px">MJ matchs joués · V victoires · VP victoires en prolongation ou aux tirs au but · DP défaites en prolongation ou aux tirs au but · D défaites.</p></div></details>
+  <p class="legend" id="maj"></p>
+</section>
+
+<!-- EQUIPES -->
+<section id="equipes">
+  <div class="eyebrow">Les équipes de ce soir</div>
+  <h2>Qui est<span>sur la glace ?</span></h2>
+  <div class="find">
+    <label for="num">Un numéro vous intrigue ? Tapez-le</label>
+    <input id="num" type="number" inputmode="numeric" min="0" max="99" placeholder="n°">
+  </div>
+  <div id="hit" aria-live="polite"></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="tNan" aria-selected="true">Nantes</button>
+    <button role="tab" id="tAdv" aria-selected="false">Chambéry</button>
+  </div>
+  <div id="roster"></div>
+  <div class="row"><a class="btn ghost" id="statsLink" href="https://www.hockeyfrance.com/competitions/championnats-seniors/d1/">Stats sur hockeyfrance.com</a></div>
+</section>
+
+<!-- REGLES -->
+<div class="band"><section id="regles">
+  <div class="eyebrow">Premier match ? Pas de panique</div>
+  <h2>Le hockey<span>en 8 règles</span></h2>
+  <img class="pic" src="img/AM3_2492.jpg" alt="Casques alignés dans le vestiaire des Corsaires">
+  <div class="grid rules" id="rules"></div>
+  <h3 style="margin:26px 0 12px">Pour aller plus loin</h3>
+  <details><summary>Le lexique du hockey</summary><div><dl class="lex" id="lex"></dl></div></details>
+  <details><summary>Les gestes de l'arbitre</summary><div><img class="gestes" src="img/gestes-1.jpg" alt="Planche des gestes de l'arbitre de hockey sur glace, document FFHG" loading="lazy"><p style="font-size:13px;margin-top:8px">Document Fédération française de hockey sur glace.</p></div></details>
+  <details><summary>La Division 1, comment ça marche ?</summary><div>
+    <p>Deuxième échelon du hockey français derrière la Ligue Magnus, la D1 réunit 16 clubs, de Dunkerque à Mont-Blanc.</p>
+    <p><b style="color:#fff">Saison régulière :</b> 30 journées en matchs aller-retour.</p>
+    <p><b style="color:#fff">Les points :</b> victoire 3 pts · victoire en prolongation ou aux tirs au but 2 pts · défaite en prolongation ou aux tirs au but 1 pt · défaite 0 pt.</p>
+    <p><b style="color:#fff">Les play-offs :</b> au printemps, les meilleures équipes s'affrontent en séries jusqu'à la finale, pour le titre de champion de France de D1.</p>
+    <a class="btn ghost" href="https://www.corsairesdenantes.fr/classement/">Voir le classement</a>
+  </div></details>
+</section></div>
+
+<!-- JEUX -->
+<section id="jeux">
+  <div class="eyebrow">Pendant les entractes</div>
+  <h2>Testez-vous<span>en tribune</span></h2>
+  <h3>Le quiz du Corsaire</h3>
+  <p>8 questions pour savoir si vous êtes prêt à monter à bord.</p>
+  <div id="quiz"></div>
+  <div class="card" id="qres" hidden><div class="score" id="qscore"></div><p id="qmsg"></p><button class="btn" id="qagain">Rejouer</button></div>
+
+  <h3 style="margin-top:34px">Le bingo du match</h3>
+  <p>Cochez chaque action quand elle arrive sur la glace. Une ligne complète ? Lancez une hola dans votre tribune !</p>
+  <div class="bingo" id="bingo"></div>
+  <div class="row"><button class="btn ghost" id="bReset">Nouvelle grille</button></div>
+</section>
+
+<!-- CALENDRIER -->
+<div class="band"><section id="calendrier">
+  <div class="eyebrow">Saison 2026-2027 · Division 1</div>
+  <h2>Le<span>calendrier</span></h2>
+  <div class="filt"><button aria-pressed="true" id="fHome">Au Petit Port</button><button aria-pressed="false" id="fAll">Tous les matchs</button></div>
+  <div class="cal" id="cal"></div>
+  <p class="legend">Horaires susceptibles d'évoluer : corsairesdenantes.fr/calendrier</p>
+  <div class="row"><a class="btn" href="https://corsairesdenantes.billetterie-club.fr/home">Réserver mes places</a></div>
+</section></div>
+
+<!-- OFFRES -->
+<section id="offres">
+  <div class="eyebrow">Billetterie · CSE · Groupes</div>
+  <h2>Revenez<span>avec la tribune</span></h2>
+  <div class="grid">
+    <div class="card offer"><h3>Billet à l'unité</h3><p>En ligne (recommandé) ou au guichet, ouvert 1h avant le coup d'envoi. Tarif réduit : moins de 14 ans, personnes en situation de handicap et accompagnants, licenciés, demandeurs d'emploi. Gratuit pour les moins de 5 ans, sans place attitrée.</p></div>
+    <div class="card offer"><h3>Abonnement 26/27</h3><p>Classique ou Premium : tous les matchs de championnat au Petit Port, la Coupe de France et les phases finales. Paiement possible en 3 ou 4 fois.</p><a href="https://www.corsairesdenantes.fr/abonnement/">Voir les formules</a></div>
+    <div class="card offer"><h3>Places CSE &amp; groupes</h3><p>Tarif préférentiel pour vos salariés, associations, clubs et groupes d'amis. Une sortie conviviale et familiale.</p></div>
+    <div class="card offer"><h3>Avant-Glace à la Taverne</h3><p>1h30 avant le match : cocktail d'accueil, 4 pièces salées et sucrées, questions-réponses avec le directeur sportif et porte-clés Corsaires offert.</p></div>
+  </div>
+  <img class="pic" src="img/igloo1.jpg" alt="L'Igloo des Corsaires, espace privatisé avec plaids et fauteuils" style="margin-top:22px" loading="lazy">
+  <div class="card offer"><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><h3>L'Igloo des Corsaires</h3><div class="price">65 € TTC / pers.</div></div><p>Espace privatisé et cocooning jusqu'à 44 personnes, tribune en surplomb de la glace, menu signature et boissons à discrétion pendant le match.</p></div>
+  <div class="contact" style="margin-top:18px">
+    <div class="eyebrow" style="color:#fff">Votre contact sorties CSE, groupes et entreprises</div>
+    <div class="nm">Morgane Le Gall</div>
+    <p style="color:#fff;margin:6px 0 0">06 63 48 87 13<br>commercial@corsairesdenantes.fr</p>
+    <div class="row"><a class="btn" href="tel:+33663488713">Appeler</a><a class="btn ghost" href="mailto:commercial@corsairesdenantes.fr">Écrire</a><a class="btn ghost" href="https://www.corsairesdenantes.fr/cse-groupe/">Offres CSE</a></div>
+  </div>
+</section>
+
+<!-- BOUTIQUE -->
+<div class="band"><section id="boutique">
+  <div class="eyebrow">Portez les couleurs</div>
+  <h2>La<span>boutique</span></h2>
+  <div class="eyebrow">Nouveautés de Noël</div>
+  <h3 style="margin:4px 0 6px">Les palets de Noël 2026</h3>
+  <p style="font-size:14px;margin:0 0 12px">Une série de 3 modèles à collectionner ou à glisser sous le sapin.</p>
+  <div class="prods">
+    <a class="prod" href="https://boutique-corsairesdenantes.com/products/palet-noel-nom-2026"><img src="img/palet_maillot.jpg" alt="Palet de Noël 2026, édition Maillot" loading="lazy"><b>Édition Maillot</b><span class="price">8&nbsp;€</span></a>
+    <a class="prod" href="https://boutique-corsairesdenantes.com/products/palet-noel-skull-2026"><img src="img/palet_skull.jpg" alt="Palet de Noël 2026, édition Skull" loading="lazy"><b>Édition Skull</b><span class="price">8&nbsp;€</span></a>
+    <a class="prod" href="https://boutique-corsairesdenantes.com/products/palet-christmas-game-2026"><img src="img/palet_xmas.jpg" alt="Palet de Noël 2026, édition Christmas Game" loading="lazy"><b>Édition Christmas Game</b><span class="price">8&nbsp;€</span></a>
+  </div>
+  <div class="deal"><div><b>Pack des 3 palets&nbsp;: 20&nbsp;€</b><br><span>le 3e palet à -50 %</span></div><a class="btn" href="https://boutique-corsairesdenantes.com/products/pack-3-palets-copie">Voir le pack</a></div>
+  <div class="grid" style="margin:22px 0">
+    <img src="img/echarpe_shop.jpg" alt="Écharpe Corsaires de Nantes" style="width:100%;border-radius:10px;aspect-ratio:1/1;object-fit:cover" loading="lazy">
+    <div>
+      <div class="card offer"><h3>L'écharpe des Corsaires</h3><p class="price" style="font-size:26px;margin:4px 0 8px">20 €</p><p>À brandir dans les tribunes du Petit Port et à offrir à tous les supporters de la famille.</p><a class="btn" href="https://boutique-corsairesdenantes.com/products/echarpe-corsaires-de-nantes">Voir l'écharpe</a></div>
+      <p style="font-size:14px;margin-top:10px">Palets et écharpe disponibles au stand boutique ce soir et sur l'e-boutique.</p>
+    </div>
+  </div>
+  <div class="grid">
+    <img src="img/promo_boutique.jpg" alt="Supporter de dos en tee-shirt Corsaires en tribune" style="width:100%;border-radius:10px;aspect-ratio:4/5;object-fit:cover" loading="lazy">
+    <div>
+      <div class="card" style="margin-bottom:12px"><h3>Au Petit Port</h3><p>Le stand boutique vous attend avant le match et pendant les entractes : maillots, écharpes, bonnets, chaussettes, mugs, palets…</p></div>
+      <div class="card" style="margin-bottom:12px"><h3>En ligne, 24h/24</h3><p>Toute la collection sur l'e-boutique officielle, livrée chez vous.</p><a class="btn" href="https://boutique-corsairesdenantes.com/">Ouvrir l'e-boutique</a></div>
+      <div class="card"><h3>Enchères maillots</h3><p>Repartez avec un maillot porté par vos Corsaires.</p><a href="https://www.corsairesdenantes.fr/encheres-maillots/">Voir les enchères</a></div>
+    </div>
+  </div>
+</section></div>
+
+<!-- PRATIQUE -->
+<section id="pratique">
+  <div class="eyebrow">Votre soirée au Petit Port</div>
+  <h2>Infos<span>pratiques</span></h2>
+  <details open><summary>Venir à la patinoire</summary><div>
+    <p><b style="color:#fff">Patinoire du Petit Port</b><br>Boulevard du Petit Port, 44300 Nantes</p>
+    <p>Tram ligne 2, arrêt Morrhonnière – Petit Port. Pensez au covoiturage et aux transports en commun.</p>
+    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Patinoire+du+Petit+Port+Nantes">Itinéraire</a>
+  </div></details>
+  <details><summary>Bar, buvette &amp; Taverne</summary><div>
+    <p>Paninis, burgers, hot-dogs, bières Winch Lager et Exocet IPA : avant le match et aux entractes. Les aliments et boissons extérieurs ne sont pas autorisés dans la patinoire.</p>
+    <p>Les gobelets sont consignés : rapportez-les au bar ou à la buvette.</p>
+    <p><b style="color:#fff">La Taverne des Corsaires</b> : l'après-match avec les joueurs et le staff, 5 € avec une consommation offerte.</p>
+  </div></details>
+  <details><summary>Après le match : la fan zone</summary><div>
+    <img class="pic" src="img/fanzone.jpg" alt="Un joueur des Corsaires salue des enfants le long de la bande" style="aspect-ratio:4/3" loading="lazy">
+    <p>Au coup de sifflet final, rendez-vous sur la glace pour rencontrer vos Corsaires, faire des photos et récolter des autographes.</p>
+  </div></details>
+  <details><summary>Billets, PMR et petites questions</summary><div>
+    <p>Billet perdu ? Retrouvez-le dans votre espace sur la billetterie en ligne : la version numérique suffit à l'entrée.</p>
+    <p>Places PMR et accompagnants : réservation par mail à billetterie@corsairesdenantes.fr.</p>
+    <a href="https://www.corsairesdenantes.fr/faq/">Toute la FAQ billetterie</a>
+  </div></details>
+  <details><summary>Devenez bénévole</summary><div>
+    <p>60 bénévoles font vivre chaque soir de match : accueil, billetterie, bar et buvette, boutique, animations. Rejoignez l'équipage et vivez les matchs de l'intérieur.</p>
+    <p>Infos et candidatures : organisation@corsairesdenantes.fr</p>
+    <a class="btn ghost" href="https://www.corsairesdenantes.fr/devenez-benevole/">En savoir plus</a>
+  </div></details>
+  <details><summary>Corsaires Solidaires</summary><div>
+    <img src="img/cs_logo.png" alt="Logo Corsaires Solidaires" style="width:84px;border-radius:10px;margin-bottom:10px">
+    <p>Le fonds de dotation du club prolonge l'engagement hors de la glace autour de quatre axes : Corsaires Insertion, Planète Corsaires, English Corsaires et Corsaires du Cœur.</p>
+    <p>Entreprises, particuliers, soutenez le fonds : contact@corsaires-solidaires.fr</p>
+  </div></details>
+  <details><summary>L'Équipage, le groupe de supporters</summary><div>
+    <p>Envie de chanter et de mettre l'ambiance ? Contactez L'Équipage : lequipage44@gmail.com ou sur leurs réseaux sociaux.</p>
+  </div></details>
+</section>
+
+<footer>
+  <img src="img/nantes_logo.png" alt="Logo Corsaires de Nantes">
+  <p class="m" style="font-weight:900;color:#fff;font-size:20px;margin:12px 0 4px">#HissonsNosCouleurs</p>
+  <p style="color:var(--grey)">Corsaires de Nantes · Hockey Pro Nantes</p>
+  <div class="row" style="justify-content:center"><a href="https://www.corsairesdenantes.fr/">Site du club</a><a href="https://www.instagram.com/corsairesdenantes/">Instagram</a><a href="https://www.facebook.com/CorsairesNantes">Facebook</a></div>
+</footer>
+
+<script>
+{
+/* ============ À MODIFIER À CHAQUE MATCH ============ */
+const MATCH = { date:'2026-12-19', label:'Samedi 19 décembre', heure:'18h' };
+const ADV = {
+  nom:'Chambéry', surnom:'Éléphants',
+  stats:'https://www.hockeyfrance.com/competitions/championnats-seniors/d1/clubs-engages/club/?club_e=82004S&phase=333&equipe=1331&saison=121&actif=stats&onglet=joueurs',
+  staff:'',
+  joueurs:[
+    // [numéro, Prénom, NOM, poste G/D/A, date de naissance JJ/MM/AAAA, nationalité]
+    [32,'Ewen','TRAN','G','30/01/2004','FRA'],[70,'Cebald','DEBIAK','G','14/10/2005','FRA'],
+    [4,'Paulin','HOSTEIN','D','10/02/2008','FRA'],[11,'Enzo','ROTOLO','D','31/01/2005','FRA'],[12,'Ilmari','VIAL','D','29/01/2006','FRA'],
+    [16,'Robin','GUIDOUX','D','08/07/2007','FRA'],[20,'Tangy','FRANZINI','D','26/08/2000','FRA'],[22,'Tian','HEBAR','D','22/06/2005','SLO'],
+    [23,'Paul','BELVAL','D','27/01/2008','FRA'],[27,'Auxence','TERRAS','D','27/04/2007','FRA'],[43,'Alim','APAKHAEV','D','02/08/2006','RUS'],
+    [76,'Joran','CHEVALLY','D','30/07/2007','FRA'],[89,'Niklas','TERGLAV','D','12/07/2004','CAN'],
+    [2,'Jure','POVSE','A','20/02/2002','SLO'],[3,'Jude','KURTAS','A','06/10/2001','USA'],[7,'Connor','GATTO','A','10/06/2001','USA'],
+    [13,'Tom','TREVIT','A','13/03/2007','FRA'],[14,'Ylhan','LEPRIEULT','A','20/11/2007','FRA'],[15,'Hector','MARTEL','A','15/01/2007','CAN/FRA'],
+    [19,'Malik','LAHSSINI','A','21/11/2009','FRA'],[19,'Basile','WURTZ','A','10/04/2008','FRA'],[37,'Gaspard','ALRIC','A','01/08/2007','FRA'],
+    [38,'Dov','REBOH','A','18/08/2003','FRA'],[49,'Arthur','HOSTEIN','A','10/02/2008','FRA'],[76,'Nathan','RIU','A','21/04/2006','FRA'],
+    [80,'Stepan','KOLONIN','A','20/11/2004','RUS/FRA'],[81,'Hugo','LETELLIER','A','01/10/2003','FRA'],[86,'Stepan','NEMTYREV','A','13/01/2005','FRA'],
+    [91,'Soren','AVOINE','A','16/06/2007','FRA'],[93,'Loe','TURLURE','A','30/07/2007','FRA'],[95,'Gianny','GAILLARD','A','29/01/2008','FRA']
+  ]
+};
+/* =================================================== */
+
+/* --- Avant-match (à mettre à jour chaque semaine) --- */
+const MAJ = 'Classement et résultats au 17 décembre 2026 (sources : corsairesdenantes.fr, betexplorer.com).';
+const COACH = { texte:'', auteur:'Franck Spinozzi, entraîneur principal' }; // coller ici le mot du coach
+// [rang, équipe, MJ, V, VP, DP, D, pts]
+const STAND = [
+ [1,'Dunkerque',14,7,3,3,1,30],[2,'Valence',14,8,1,2,3,28],[3,'Neuilly-sur-Marne',14,8,1,2,3,28],[4,'Lyon',14,8,1,1,4,27],
+ [5,'Nantes',14,7,2,1,4,26],[6,'Tours',14,6,2,3,3,25],[7,'Épinal',14,7,1,1,5,24],[8,'Meudon',14,5,1,2,6,19],
+ [9,'Cholet',13,4,1,5,3,19],[10,'Chambéry',13,5,2,0,6,19],[11,'Mont-Blanc',13,4,2,2,5,18],[12,'Caen',13,4,1,2,6,16],
+ [13,'Strasbourg',14,3,3,0,8,15],[14,'Morzine-Avoriaz',14,3,2,1,8,14],[15,'Villard-de-Lans',14,3,0,0,11,9],[16,'Valenciennes',14,3,2,0,9,7]
+];
+// résultats Nantes : [date, adversaire, domicile 1/0, buts Nantes, buts adv., type V/VP/DP/D]
+const NAN_RES = [
+ ['03/10','Valenciennes',0,3,0,'V'],['10/10','Strasbourg',1,2,3,'DP'],['16/10','Cholet',0,3,1,'V'],['24/10','Morzine-Avoriaz',1,4,2,'V'],
+ ['27/10','Meudon',0,5,1,'V'],['31/10','Villard-de-Lans',1,6,2,'V'],['07/11','Valence',0,1,3,'D'],['10/11','Caen',0,4,2,'V'],
+ ['14/11','Lyon',1,3,2,'VP'],['21/11','Dunkerque',0,4,5,'D'],['28/11','Épinal',1,1,4,'D'],['02/12','Neuilly-sur-Marne',0,3,2,'VP'],
+ ['05/12','Mont-Blanc',1,3,0,'V'],['12/12','Tours',0,1,2,'D']
+];
+const ADV_RES = [ // 5 derniers matchs de l'adversaire : [date, adversaire, domicile 1/0, buts adv., buts encaissés, type]
+ ['14/11','Valenciennes',0,2,5,'D'],['28/11','Cholet',0,1,4,'D'],['02/12','Morzine-Avoriaz',1,4,7,'D'],['05/12','Meudon',0,2,3,'D'],['16/12','Villard-de-Lans',1,7,1,'V']
+];
+const H2H = [
+ ['03/01/2026','Nantes 1 – 4 Chambéry','Saison 2025-2026, au Petit Port'],
+ ['18/10/2025','Chambéry 7 – 2 Nantes','Saison 2025-2026, à Chambéry']
+];
+const PM = {
+ nan:{ plus:['Une défense solide : 28 buts encaissés en 14 matchs (2 par match) et 2 blanchissages, à Valenciennes et contre Mont-Blanc.','Des Corsaires conquérants en déplacement : 5 victoires en 8 matchs à l\'extérieur.','Le sang-froid en fin de match : 2 victoires en prolongation ou aux tirs au but (Lyon, Neuilly).'],
+       moins:['Une forme irrégulière : 2 victoires sur les 5 derniers matchs.','Des points laissés au Petit Port : défaite aux tirs au but contre Strasbourg et revers 1-4 face à Épinal.'] },
+ adv:{ plus:['L\'attaque qui fait peur : 46 buts en 13 matchs, plus de 3,5 par rencontre.','Une forteresse à domicile : 7 victoires en 8 matchs à Chambéry, dont un 7-1 face à Villard mercredi.','Une équipe jeune et pleine d\'énergie.'],
+       moins:['Aucune victoire à l\'extérieur cette saison : 5 défaites en 5 déplacements.','Une défense perméable : 40 buts encaissés, plus de 3 par match.'] }
+};
+
+const NAN = {
+  nom:'Nantes',
+  stats:'https://www.hockeyfrance.com/competitions/championnats-seniors/d1/clubs-engages/club/?club_e=52005S&id_compet=241&equipe_id=3463',
+  staff:'<b>Franck Spinozzi</b> · entraîneur principal<br><b>François Dusseau</b> · manager sportif',
+  joueurs:[
+    [1,'Ethan','LANGENEGGER','G',26,'CAN'],[90,'Côme','SOGHOMONIAN','G',21,'FRA'],
+    [7,'Wille','HEDQVIST','D',26,'SWE'],[15,'Eliot','ARDOUIN','D',30,'FRA'],[17,'Raphaël','BRITES','D',21,'FRA'],[20,'Émilien','LOCHU','D',22,'FRA'],
+    [22,'Matthieu','ROUXEL','D',23,'FRA'],[71,'Luke','ZAZULA','D',26,'CAN'],[98,'Aleksandr','YAKIMENKO','D',29,'RUS'],
+    [9,'Ryan','COUGHLIN','A',25,'USA'],[10,'William','FILTEAU','A',21,'CAN'],[11,'Benoît','VALIER','A',31,'FRA'],[13,'Frédéric','POTVIN','A',22,'CAN'],
+    [16,'Rémi','THOMAS','A',32,'FRA'],[19,'Hugo','FERRARI','A',22,'FRA'],[24,'Mathieu','ANDRÉ','A',36,'FRA'],[44,'Julien','MSUMBU','A',29,'FRA'],
+    [46,'Evan','CHAUVEL','A',18,'FRA'],[63,'Brewan','CLOAREC','A',20,'FRA'],[72,'Thomas','DOGEMONT','A',20,'FRA'],[86,'Joan','CERDA','A',26,'FRA'],
+    [88,'Raphaël','CACHEUX','A',21,'FRA'],[95,'Sacha','BRZEZULA','A',21,'FRA']
+  ]
+};
+
+const CAL = [
+ ['2026-10-03','Valenciennes',0],['2026-10-10','Strasbourg',1,'18h'],['2026-10-16','Cholet',0],['2026-10-24','Morzine-Avoriaz',1,'18h'],
+ ['2026-10-27','Meudon',0],['2026-10-31','Villard-de-Lans',1,'18h'],['2026-11-07','Valence',0],['2026-11-10','Caen',0],['2026-11-14','Lyon',1,'18h'],
+ ['2026-11-21','Dunkerque',0],['2026-11-28','Épinal',1,'18h'],['2026-12-02','Neuilly-sur-Marne',0],['2026-12-05','Mont-Blanc',1,'18h'],
+ ['2026-12-15','Tours',0],['2026-12-19','Chambéry',1,'18h'],['2026-12-23','Chambéry',0],['2027-01-09','Tours',1,'18h'],['2027-01-12','Mont-Blanc',0],
+ ['2027-01-16','Neuilly-sur-Marne',1,'18h'],['2027-01-23','Épinal',0],['2027-01-26','Dunkerque',1,'20h'],['2027-01-30','Lyon',0],
+ ['2027-02-02','Caen',1,'20h'],['2027-02-06','Valence',1,'18h'],['2027-02-13','Villard-de-Lans',0],['2027-02-16','Meudon',1,'20h'],
+ ['2027-02-20','Morzine-Avoriaz',0],['2027-02-23','Cholet',1,'20h'],['2027-02-27','Strasbourg',0],['2027-03-06','Valenciennes',1,'18h']
+];
+
+const RULES = [
+ ['3 × 20 minutes','Trois tiers-temps de 20 minutes de jeu effectif : le chrono s\'arrête à chaque coup de sifflet. Deux pauses entre les tiers.'],
+ ['5 + 1 sur la glace','Cinq joueurs et un gardien par équipe. Les changements se font « à la volée », sans arrêter le jeu.'],
+ ['Le hors-jeu','Un attaquant ne peut pas franchir la ligne bleue adverse avant le palet.'],
+ ['Le dégagement interdit','Envoyer le palet depuis son camp au-delà de la ligne de but adverse est sanctionné : mise au jeu dans sa propre zone.'],
+ ['Les pénalités','2 minutes (mineure), 5 minutes (majeure), 10 minutes (méconduite) : le joueur fautif file en prison.'],
+ ['Le powerplay','L\'équipe en supériorité joue à 5 contre 4. Un but marqué libère le joueur pénalisé (pénalité mineure).'],
+ ['La mise au jeu','Chaque reprise se fait par un engagement entre deux joueurs, sur l\'un des 9 points de la glace.'],
+ ['Égalité ?','En saison régulière, prolongation en mort subite puis, si besoin, séance de tirs au but.']
+];
+
+const LEX = [
+ ['Palet','Disque de caoutchouc vulcanisé de 170 g, souvent congelé avant le match pour moins rebondir.'],
+ ['Tiers-temps','Une des trois périodes de 20 minutes.'],
+ ['Prison','Le banc des pénalités, où patiente le joueur sanctionné.'],
+ ['Powerplay','Supériorité numérique après une pénalité adverse.'],
+ ['Boxplay','Infériorité numérique : l\'équipe se resserre devant son gardien.'],
+ ['Slapshot','Le lancer frappé, crosse armée haut : le tir le plus puissant.'],
+ ['Mise au jeu','L\'engagement entre deux joueurs, aussi appelé face-off.'],
+ ['Enclave','La zone devant la cage, d\'où partent les tirs les plus dangereux.'],
+ ['Assist','La passe décisive. Un but peut en compter jusqu\'à deux.'],
+ ['Hat-trick','Trois buts du même joueur dans le même match.'],
+ ['Cage vide','En fin de match, l\'équipe menée remplace son gardien par un attaquant.'],
+ ['Time-out','30 secondes d\'arrêt, une seule fois par match pour chaque équipe.'],
+ ['Surfaceuse','La machine qui refait la glace pendant les entractes.']
+];
+
+const QUIZ = [
+ ['Combien de joueurs par équipe sur la glace, gardien compris ?',['5','6','7'],1],
+ ['Combien dure un tiers-temps de jeu effectif ?',['15 minutes','20 minutes','30 minutes'],1],
+ ['Une pénalité mineure envoie le joueur en prison pour…',['2 minutes','5 minutes','10 minutes'],0],
+ ['Que veut dire « powerplay » ?',['Un tir très puissant','La supériorité numérique','La séance de tirs au but'],1],
+ ['Quelle ligne un attaquant ne doit pas franchir avant le palet ?',['La ligne rouge','La ligne bleue adverse','La ligne de but'],1],
+ ['Une victoire en prolongation rapporte…',['1 point','2 points','3 points'],1],
+ ['Un hat-trick, c\'est…',['3 buts du même joueur','3 pénalités d\'affilée','3 arrêts du gardien'],0],
+ ['En quelle année sont nés les Corsaires de Nantes ?',['1968','1984','2001'],1]
+];
+
+const BINGO = ['But des Corsaires','Arrêt réflexe du gardien','Pénalité de 2 min','Powerplay','Crosse cassée','Palet dans le public','Poteau !','Time-out',
+ 'Mise au jeu gagnée','Tir de la ligne bleue','But en powerplay','Hors-jeu sifflé','Ola en tribune','Passage de la surfaceuse','Dégagement interdit','Victoire !'];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const POS = {G:'Gardiens',D:'Défenseurs',A:'Attaquants'};
+const POS1 = {G:'Gardien',D:'Défenseur',A:'Attaquant'};
+const md = new Date(MATCH.date+'T12:00');
+const age = v => { if (typeof v === 'number') return v; const [d,m,y] = v.split('/').map(Number); let a = md.getFullYear()-y; if (md.getMonth()+1 < m || (md.getMonth()+1 === m && md.getDate() < d)) a--; return a; };
+
+$('advName').textContent = ADV.nom;
+$('tAdv').textContent = ADV.nom;
+$('when').innerHTML = esc(MATCH.label) + ' · <b>' + esc(MATCH.heure) + '</b> · Patinoire du Petit Port';
+
+let team = NAN;
+function roster(){
+  const t = team;
+  $('roster').innerHTML = ['G','D','A'].map(p => '<div class="pos">'+POS[p]+'</div>' +
+    t.joueurs.filter(j => j[3]===p).sort((a,b)=>a[0]-b[0]).map(j =>
+      '<div class="pl"><div class="n">'+j[0]+'</div><div><b>'+esc(j[2])+'</b><small>'+esc(j[1])+'</small></div><div class="c">'+esc(j[5])+'<br>'+age(j[4])+' ans</div></div>').join('')
+  ).join('') + (t.staff ? '<p class="staff">'+t.staff+'</p>' : '');
+  $('statsLink').href = t.stats;
+  $('statsLink').textContent = 'Stats de ' + t.nom + ' sur hockeyfrance.com';
+}
+function tab(t){ team = t; $('tNan').setAttribute('aria-selected', t===NAN); $('tAdv').setAttribute('aria-selected', t===ADV); roster(); }
+$('tNan').onclick = () => tab(NAN);
+$('tAdv').onclick = () => tab(ADV);
+roster();
+
+$('num').addEventListener('input', e => {
+  const n = parseInt(e.target.value, 10);
+  if (isNaN(n)) { $('hit').innerHTML = ''; return; }
+  const hits = [...NAN.joueurs.map(j=>[NAN,j]), ...ADV.joueurs.map(j=>[ADV,j])].filter(([,j]) => j[0]===n);
+  $('hit').innerHTML = hits.length ? hits.map(([t,j]) => '<div class="hit"><div class="pl" style="border:0;padding:0;width:100%"><div class="n">'+j[0]+'</div><div><b>'+esc(j[1])+' '+esc(j[2])+'</b><small>'+esc(t.nom)+' · '+POS1[j[3]]+'</small></div><div class="c">'+esc(j[5])+'</div></div></div>').join('')
+    : '<p>Personne ne porte le n°'+n+' ce soir.</p>';
+});
+
+$('rules').innerHTML = RULES.map(r => '<div class="card"><h3>'+r[0]+'</h3><p>'+r[1]+'</p></div>').join('');
+$('lex').innerHTML = LEX.map(l => '<dt>'+l[0]+'</dt><dd>'+l[1]+'</dd>').join('');
+
+/* avant-match */
+const avg = t => (t.joueurs.reduce((s,j)=>s+age(j[4]),0)/t.joueurs.length).toFixed(1).replace('.',',');
+const row = n => STAND.find(r => r[1] === n);
+const rn = row('Nantes'), ra = row(ADV.nom);
+$('coach').innerHTML = COACH.texte ? '<div class="coach"><div class="eyebrow" style="color:#fff">Le mot du coach</div><q>'+esc(COACH.texte)+'</q><div class="by">'+esc(COACH.auteur)+'</div></div>' : '';
+$('ranks').innerHTML = [[rn,'nan'],[ra,'adv']].map(([r,c]) => r ? '<div class="big '+c+'"><div class="m" style="font-weight:900">'+esc(r[1])+'</div><div class="v">'+r[0]+'<sup style="font-size:18px">e</sup></div><div class="l">'+r[7]+' pts en '+r[2]+' matchs<br>'+r[3]+' V · '+r[4]+' VP · '+r[5]+' DP · '+r[6]+' D</div></div>' : '').join('')
+ + '<div class="big nan"><div class="v">'+avg(NAN)+'</div><div class="l">ans de moyenne d\'âge à Nantes</div></div><div class="big adv"><div class="v">'+avg(ADV)+'</div><div class="l">ans de moyenne d\'âge à '+esc(ADV.nom)+'</div></div>';
+const badge = t => '<span class="f'+({V:'V',VP:'P',DP:'p',D:'D'})[t]+'" title="'+t+'">'+t+'</span>';
+const nanLast = NAN_RES.slice(-5);
+const advLast = ADV_RES.slice(-5);
+$('forms').innerHTML = '<div class="card" style="margin-bottom:10px"><b class="m">Nantes</b><div class="form">'+nanLast.map(r=>badge(r[5])).join('')+'</div><p style="font-size:13px;margin:0">'+nanLast.map(r=>(r[2]?'':'@ ')+r[1]+' '+r[3]+'-'+r[4]).join(' · ')+'</p></div>'
+ + '<div class="card"><b class="m">'+esc(ADV.nom)+'</b><div class="form">'+advLast.map(r=>badge(r[5])).join('')+'</div><p style="font-size:13px;margin:0">'+advLast.map(r=>(r[2]?'':'@ ')+r[1]+' '+r[3]+'-'+r[4]).join(' · ')+'</p></div>';
+const pmCard = (nom, d) => '<div class="card"><h3>'+esc(nom)+'</h3><span class="tag">Points forts</span><ul>'+d.plus.map(x=>'<li>'+x+'</li>').join('')+'</ul><span class="tag m">Points faibles</span><ul>'+d.moins.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
+$('pm').innerHTML = pmCard('Nantes', PM.nan) + pmCard(ADV.nom, PM.adv);
+$('h2h').innerHTML = H2H.map(h => '<div class="res" style="grid-template-columns:88px minmax(0,1fr)"><div class="t" style="font-size:13px">'+h[0]+'</div><div><b class="m">'+h[1]+'</b><br><small style="color:var(--grey)">'+h[2]+'</small></div></div>').join('') + '<p style="font-size:14px;margin-top:10px">Premier duel de la saison ce soir, avant le match retour à Chambéry mercredi 23 décembre. L\'heure de la revanche ?</p>';
+$('nanRes').innerHTML = NAN_RES.slice().reverse().map(r => '<div class="res"><div class="t" style="font-size:13px">'+r[0]+'</div><div>'+(r[2]?'Nantes – '+r[1]:r[1]+' – Nantes')+'</div><div class="sc">'+(r[2]?r[3]+'-'+r[4]:r[4]+'-'+r[3])+' '+badge(r[5]).replace('<span','<span style="display:inline-grid;width:30px;height:24px;border-radius:5px;font-size:11px;place-items:center"')+'</div></div>').join('');
+$('stand').innerHTML = '<tr><th>#</th><th>Équipe</th><th>MJ</th><th>V</th><th>VP</th><th>DP</th><th>D</th><th>Pts</th></tr>' + STAND.map(r => '<tr class="'+(r[1]==='Nantes'?'me':r[1]===ADV.nom?'op':'')+'">'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
+$('maj').textContent = MAJ;
+
+/* quiz */
+let good = 0, done = 0;
+function quiz(){
+  good = 0; done = 0; $('qres').hidden = true;
+  $('quiz').innerHTML = QUIZ.map((q,i) => '<div class="q"><p style="color:#fff;font-weight:600;margin:0">'+(i+1)+'. '+q[0]+'</p><div class="opts">'+q[1].map((o,k)=>'<button data-q="'+i+'" data-k="'+k+'">'+o+'</button>').join('')+'</div></div>').join('');
+}
+$('quiz').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const q = +b.dataset.q, k = +b.dataset.k, box = b.parentNode;
+  if (box.dataset.done) return; box.dataset.done = 1; done++;
+  const ok = QUIZ[q][2];
+  box.children[ok].classList.add('ok');
+  if (k === ok) good++; else b.classList.add('ko');
+  if (done === QUIZ.length) {
+    $('qres').hidden = false;
+    $('qscore').textContent = good + ' / ' + QUIZ.length;
+    $('qmsg').textContent = good >= 7 ? 'Capitaine ! Vous pouvez expliquer le hors-jeu à votre voisin.' : good >= 4 ? 'Bon matelot : encore quelques matchs et vous serez incollable.' : 'Moussaillon : relisez les 8 règles, ça vient vite !';
+    $('qres').scrollIntoView({block:'nearest'});
+  }
+});
+$('qagain').onclick = () => { quiz(); $('quiz').scrollIntoView(); };
+quiz();
+
+/* bingo */
+const KEY = 'corsaires-bingo-' + MATCH.date;
+let grid, marks;
+function load(){ try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.grid) return s; } catch(e){} return null; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify({grid, marks})); } catch(e){} }
+function newGrid(){ grid = BINGO.map((t,i)=>[Math.random(),i]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]); marks = []; save(); drawBingo(); }
+function drawBingo(){ $('bingo').innerHTML = grid.map((g,i)=>'<button data-i="'+i+'" class="'+(marks.includes(i)?'x':'')+'" aria-pressed="'+marks.includes(i)+'">'+BINGO[g]+'</button>').join(''); }
+$('bingo').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i; marks = marks.includes(i) ? marks.filter(x=>x!==i) : [...marks,i]; save(); drawBingo(); });
+$('bReset').onclick = newGrid;
+const st = load(); if (st) { grid = st.grid; marks = st.marks || []; drawBingo(); } else newGrid();
+
+/* calendar */
+let homeOnly = true;
+const MOIS = ['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+function cal(){
+  const today = new Date(); today.setHours(0,0,0,0);
+  $('cal').innerHTML = CAL.filter(c => !homeOnly || c[2]).map(c => {
+    const d = new Date(c[0]+'T12:00'), past = d < today && c[0] !== MATCH.date, now = c[0] === MATCH.date && c[2];
+    const wd = d.toLocaleDateString('fr-FR',{weekday:'short'});
+    return '<div class="m-row'+(c[2]?' home':'')+(past?' past':'')+(now?' now':'')+'"><div class="d">'+d.getDate()+' '+MOIS[d.getMonth()]+'<br><span class="t">'+wd+'</span></div><div class="m" style="font-weight:800">'+(c[2]?'':'@ ')+c[1]+'</div><div class="t">'+(now?'<span style="color:#fff">Ce soir</span>':(c[3]||''))+'</div></div>';
+  }).join('');
+}
+$('fHome').onclick = () => { homeOnly = true; $('fHome').setAttribute('aria-pressed',true); $('fAll').setAttribute('aria-pressed',false); cal(); };
+$('fAll').onclick = () => { homeOnly = false; $('fAll').setAttribute('aria-pressed',true); $('fHome').setAttribute('aria-pressed',false); cal(); };
+cal();
+
+/* nav highlight */
+const links = [...document.querySelectorAll('nav a')];
+const navObs = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#'+en.target.id)); const a = links.find(a=>a.classList.contains('on')); a && $('nav').scrollTo({left:a.offsetLeft-20,behavior:'smooth'}); } }), {rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s => navObs.observe(s));
+}
+</script>
+</body>
+</html>
