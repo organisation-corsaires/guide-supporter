@@ -141,8 +141,8 @@ footer img{width:72px;border-radius:50%;background:#fff;padding:3px}
   <div class="hin">
     <img class="crest" src="img/nantes_logo.png" alt="Logo Corsaires de Nantes">
     <div class="eyebrow">Guide du supporter · Division 1 · Saison 2026-2027</div>
-    <div class="vs"><span>Nantes</span><i>vs</i><span id="advName">Chambéry</span></div>
-    <div class="when" id="when">Samedi 19 décembre · <b>18h</b> · Patinoire du Petit Port</div>
+    <div class="vs"><span>Nantes</span><i>vs</i><span id="advName">Tours</span></div>
+    <div class="when" id="when">Samedi 9 janvier · <b>18h</b> · Patinoire du Petit Port</div>
   </div>
 </header>
 
@@ -179,7 +179,7 @@ footer img{width:72px;border-radius:50%;background:#fff;padding:3px}
   <div id="hit" aria-live="polite"></div>
   <div class="tabs" role="tablist">
     <button role="tab" id="tNan" aria-selected="true">Nantes</button>
-    <button role="tab" id="tAdv" aria-selected="false">Chambéry</button>
+    <button role="tab" id="tAdv" aria-selected="false">Tours</button>
   </div>
   <div id="roster"></div>
   <div class="row"><a class="btn ghost" id="statsLink" href="https://www.hockeyfrance.com/competitions/championnats-seniors/d1/">Stats sur hockeyfrance.com</a></div>
@@ -252,9 +252,9 @@ footer img{width:72px;border-radius:50%;background:#fff;padding:3px}
 <div class="band"><section id="boutique">
   <div class="eyebrow">Portez les couleurs</div>
   <h2>La<span>boutique</span></h2>
-  <div class="eyebrow">Nouveautés de Noël</div>
+  <div class="eyebrow">Édition limitée</div>
   <h3 style="margin:4px 0 6px">Les palets de Noël 2026</h3>
-  <p style="font-size:14px;margin:0 0 12px">Une série de 3 modèles à collectionner ou à glisser sous le sapin.</p>
+  <p style="font-size:14px;margin:0 0 12px">Une série de 3 modèles à collectionner, dans la limite des stocks disponibles.</p>
   <div class="prods">
     <a class="prod" href="https://boutique-corsairesdenantes.com/products/palet-noel-nom-2026"><img src="img/palet_maillot.jpg" alt="Palet de Noël 2026, édition Maillot" loading="lazy"><b>Édition Maillot</b><span class="price">8&nbsp;€</span></a>
     <a class="prod" href="https://boutique-corsairesdenantes.com/products/palet-noel-skull-2026"><img src="img/palet_skull.jpg" alt="Palet de Noël 2026, édition Skull" loading="lazy"><b>Édition Skull</b><span class="price">8&nbsp;€</span></a>
@@ -326,57 +326,56 @@ footer img{width:72px;border-radius:50%;background:#fff;padding:3px}
 <script>
 {
 /* ============ À MODIFIER À CHAQUE MATCH ============ */
-const MATCH = { date:'2026-12-19', label:'Samedi 19 décembre', heure:'18h' };
+const MATCH = { date:'2027-01-09', label:'Samedi 9 janvier', heure:'18h' };
 const ADV = {
-  nom:'Chambéry', surnom:'Éléphants',
-  stats:'https://www.hockeyfrance.com/competitions/championnats-seniors/d1/clubs-engages/club/?club_e=82004S&phase=333&equipe=1331&saison=121&actif=stats&onglet=joueurs',
+  nom:'Tours', surnom:'Remparts',
+  stats:'https://www.hockeyfrance.com/competitions/championnats-seniors/d1/clubs-engages/club/?club_e=24007',
   staff:'',
   joueurs:[
-    // [numéro, Prénom, NOM, poste G/D/A, date de naissance JJ/MM/AAAA, nationalité]
-    [32,'Ewen','TRAN','G','30/01/2004','FRA'],[70,'Cebald','DEBIAK','G','14/10/2005','FRA'],
-    [4,'Paulin','HOSTEIN','D','10/02/2008','FRA'],[11,'Enzo','ROTOLO','D','31/01/2005','FRA'],[12,'Ilmari','VIAL','D','29/01/2006','FRA'],
-    [16,'Robin','GUIDOUX','D','08/07/2007','FRA'],[20,'Tangy','FRANZINI','D','26/08/2000','FRA'],[22,'Tian','HEBAR','D','22/06/2005','SLO'],
-    [23,'Paul','BELVAL','D','27/01/2008','FRA'],[27,'Auxence','TERRAS','D','27/04/2007','FRA'],[43,'Alim','APAKHAEV','D','02/08/2006','RUS'],
-    [76,'Joran','CHEVALLY','D','30/07/2007','FRA'],[89,'Niklas','TERGLAV','D','12/07/2004','CAN'],
-    [2,'Jure','POVSE','A','20/02/2002','SLO'],[3,'Jude','KURTAS','A','06/10/2001','USA'],[7,'Connor','GATTO','A','10/06/2001','USA'],
-    [13,'Tom','TREVIT','A','13/03/2007','FRA'],[14,'Ylhan','LEPRIEULT','A','20/11/2007','FRA'],[15,'Hector','MARTEL','A','15/01/2007','CAN/FRA'],
-    [19,'Malik','LAHSSINI','A','21/11/2009','FRA'],[19,'Basile','WURTZ','A','10/04/2008','FRA'],[37,'Gaspard','ALRIC','A','01/08/2007','FRA'],
-    [38,'Dov','REBOH','A','18/08/2003','FRA'],[49,'Arthur','HOSTEIN','A','10/02/2008','FRA'],[76,'Nathan','RIU','A','21/04/2006','FRA'],
-    [80,'Stepan','KOLONIN','A','20/11/2004','RUS/FRA'],[81,'Hugo','LETELLIER','A','01/10/2003','FRA'],[86,'Stepan','NEMTYREV','A','13/01/2005','FRA'],
-    [91,'Soren','AVOINE','A','16/06/2007','FRA'],[93,'Loe','TURLURE','A','30/07/2007','FRA'],[95,'Gianny','GAILLARD','A','29/01/2008','FRA']
+    // [numéro, Prénom, NOM, poste G/D/A, date de naissance JJ/MM/AAAA, nationalité] ; laisser '' si inconnu
+    // Source : lesrempartsdetours.fr/joueurs/index (22/12/2026), sans dates de naissance ni nationalités
+    [30,'Thomas','ALIPHAT-DUFOUR','G','',''],[31,'Sébastien','RAIBON','G','',''],[1,'Jean-Philippe','FONTAINE','G','',''],
+    [22,'Andrea','PALAT','D','',''],[27,'Phil','KISS','D','',''],[93,'Milo','AVOINE','D','',''],[18,'Christophe','TIRAMANI','D','',''],
+    [3,'Liam','WITTAKER','D','',''],[7,'Matthieu','FRECON','D','',''],[5,'Alexandre','PASCAL','D','',''],[8,'Théo','LE DANTEC','D','',''],
+    [72,'Antoine','DESROCHERS','D','',''],
+    [95,'Liam','KINDREE','A','',''],[34,'Samy','PARÉ','A','',''],[29,'Jagger','WILLIAMSON','A','',''],[53,'Andrew','SURIYUTH','A','',''],
+    [4,'Vince','TARTARI','A','',''],[10,'Peter','BOURGAUT','A','',''],[91,'Quentin','JACQUIER','A','',''],[74,'Armand','JAYAT','A','',''],
+    [24,'Léo','LESAGE','A','',''],[12,'Théo','LARROQUE','A','',''],[86,'Steven','FOURNIER','A','',''],[9,'Elie','RAIBON','A','','']
   ]
 };
 /* =================================================== */
 
 /* --- Avant-match (à mettre à jour chaque semaine) --- */
-const MAJ = 'Classement et résultats au 17 décembre 2026 (sources : corsairesdenantes.fr, betexplorer.com).';
+const MAJ = 'Classement et résultats au 22 décembre 2026, après la 15e journée (sources : hockeyfrance.com, corsairesdenantes.fr).';
 const COACH = { texte:'', auteur:'Franck Spinozzi, entraîneur principal' }; // coller ici le mot du coach
 // [rang, équipe, MJ, V, VP, DP, D, pts]
 const STAND = [
- [1,'Dunkerque',14,7,3,3,1,30],[2,'Valence',14,8,1,2,3,28],[3,'Neuilly-sur-Marne',14,8,1,2,3,28],[4,'Lyon',14,8,1,1,4,27],
- [5,'Nantes',14,7,2,1,4,26],[6,'Tours',14,6,2,3,3,25],[7,'Épinal',14,7,1,1,5,24],[8,'Meudon',14,5,1,2,6,19],
- [9,'Cholet',13,4,1,5,3,19],[10,'Chambéry',13,5,2,0,6,19],[11,'Mont-Blanc',13,4,2,2,5,18],[12,'Caen',13,4,1,2,6,16],
- [13,'Strasbourg',14,3,3,0,8,15],[14,'Morzine-Avoriaz',14,3,2,1,8,14],[15,'Villard-de-Lans',14,3,0,0,11,9],[16,'Valenciennes',14,3,2,0,9,7]
+ [1,'Neuilly-sur-Marne',15,9,1,2,3,31],[2,'Lyon',15,9,1,1,4,30],[3,'Dunkerque',15,7,3,3,2,30],[4,'Valence',15,8,1,2,4,28],
+ [5,'Épinal',15,8,1,1,5,27],[6,'Nantes',15,7,2,1,5,26],[7,'Tours',15,6,2,3,4,25],[8,'Cholet',14,5,1,5,3,22],
+ [9,'Chambéry',14,6,2,0,6,22],[10,'Meudon',15,5,2,2,6,21],[11,'Caen',14,5,1,2,6,19],[12,'Mont-Blanc',14,4,2,2,6,18],
+ [13,'Strasbourg',15,3,3,1,8,16],[14,'Morzine-Avoriaz',15,3,2,1,9,14],[15,'Valenciennes',15,4,2,0,9,10],[16,'Villard-de-Lans',15,3,0,0,12,9]
 ];
 // résultats Nantes : [date, adversaire, domicile 1/0, buts Nantes, buts adv., type V/VP/DP/D]
 const NAN_RES = [
  ['03/10','Valenciennes',0,3,0,'V'],['10/10','Strasbourg',1,2,3,'DP'],['16/10','Cholet',0,3,1,'V'],['24/10','Morzine-Avoriaz',1,4,2,'V'],
  ['27/10','Meudon',0,5,1,'V'],['31/10','Villard-de-Lans',1,6,2,'V'],['07/11','Valence',0,1,3,'D'],['10/11','Caen',0,4,2,'V'],
  ['14/11','Lyon',1,3,2,'VP'],['21/11','Dunkerque',0,4,5,'D'],['28/11','Épinal',1,1,4,'D'],['02/12','Neuilly-sur-Marne',0,3,2,'VP'],
- ['05/12','Mont-Blanc',1,3,0,'V'],['12/12','Tours',0,1,2,'D']
+ ['05/12','Mont-Blanc',1,3,0,'V'],['12/12','Tours',0,1,2,'D'],
+ ['19/12','Chambéry',1,1,5,'D']
 ];
 const ADV_RES = [ // 5 derniers matchs de l'adversaire : [date, adversaire, domicile 1/0, buts adv., buts encaissés, type]
- ['14/11','Valenciennes',0,2,5,'D'],['28/11','Cholet',0,1,4,'D'],['02/12','Morzine-Avoriaz',1,4,7,'D'],['05/12','Meudon',0,2,3,'D'],['16/12','Villard-de-Lans',1,7,1,'V']
+ ['28/11','Morzine-Avoriaz',0,4,3,'VP'],['02/12','Meudon',1,4,1,'V'],['05/12','Villard-de-Lans',0,3,1,'V'],['12/12','Nantes',1,2,1,'V'],['19/12','Caen',0,1,2,'D']
 ];
 const H2H = [
- ['03/01/2026','Nantes 1 – 4 Chambéry','Saison 2025-2026, au Petit Port'],
- ['18/10/2025','Chambéry 7 – 2 Nantes','Saison 2025-2026, à Chambéry']
+ ['12/12/2026','Tours 2 – 1 Nantes','Saison 2026-2027, à Tours (doublé de Steven Fournier)'],
+ ['20/12/2025','Nantes 4 – 3 Tours','Saison 2025-2026, au Petit Port, après prolongation'],
+ ['11/10/2025','Tours 3 – 1 Nantes','Saison 2025-2026, à Tours']
 ];
 const PM = {
- nan:{ plus:['Une défense solide : 28 buts encaissés en 14 matchs (2 par match) et 2 blanchissages, à Valenciennes et contre Mont-Blanc.','Des Corsaires conquérants en déplacement : 5 victoires en 8 matchs à l\'extérieur.','Le sang-froid en fin de match : 2 victoires en prolongation ou aux tirs au but (Lyon, Neuilly).'],
-       moins:['Une forme irrégulière : 2 victoires sur les 5 derniers matchs.','Des points laissés au Petit Port : défaite aux tirs au but contre Strasbourg et revers 1-4 face à Épinal.'] },
- adv:{ plus:['L\'attaque qui fait peur : 46 buts en 13 matchs, plus de 3,5 par rencontre.','Une forteresse à domicile : 7 victoires en 8 matchs à Chambéry, dont un 7-1 face à Villard mercredi.','Une équipe jeune et pleine d\'énergie.'],
-       moins:['Aucune victoire à l\'extérieur cette saison : 5 défaites en 5 déplacements.','Une défense perméable : 40 buts encaissés, plus de 3 par match.'] }
+ nan:{ plus:['La 2e meilleure défense de D1 : 34 buts encaissés en 15 matchs et 2 blanchissages, à Valenciennes et contre Mont-Blanc.','Des Corsaires conquérants en déplacement : 5 victoires en 8 matchs à l\'extérieur.','Le sang-froid en fin de match : 2 victoires en prolongation ou aux tirs au but (Lyon, Neuilly).'],
+       moins:['Une forme en berne : 2 défaites de suite, à Tours (1-2) puis contre Chambéry (1-5).','Des points laissés au Petit Port : 3 victoires dans le temps réglementaire en 7 matchs à domicile.'] },
+ adv:{ plus:['Steven Fournier de retour : co-meilleur pointeur de D1 la saison passée (50 points), auteur des 2 buts tourangeaux contre Nantes le 12 décembre.','Une belle série : 5 victoires de suite entre le 21 novembre et le 12 décembre.','Solides chez eux : 6 victoires en 8 matchs à Tours.'],
+       moins:['Une défense perméable : 46 buts encaissés en 15 matchs, plus de 3 par rencontre.','Moins à l\'aise en déplacement : 2 victoires en 7 matchs à l\'extérieur, dont un 1-8 à Dunkerque et un 1-6 à Chambéry.'] }
 };
 
 const NAN = {
@@ -398,7 +397,7 @@ const CAL = [
  ['2026-10-03','Valenciennes',0],['2026-10-10','Strasbourg',1,'18h'],['2026-10-16','Cholet',0],['2026-10-24','Morzine-Avoriaz',1,'18h'],
  ['2026-10-27','Meudon',0],['2026-10-31','Villard-de-Lans',1,'18h'],['2026-11-07','Valence',0],['2026-11-10','Caen',0],['2026-11-14','Lyon',1,'18h'],
  ['2026-11-21','Dunkerque',0],['2026-11-28','Épinal',1,'18h'],['2026-12-02','Neuilly-sur-Marne',0],['2026-12-05','Mont-Blanc',1,'18h'],
- ['2026-12-15','Tours',0],['2026-12-19','Chambéry',1,'18h'],['2026-12-23','Chambéry',0],['2027-01-09','Tours',1,'18h'],['2027-01-12','Mont-Blanc',0],
+ ['2026-12-12','Tours',0],['2026-12-19','Chambéry',1,'18h'],['2026-12-23','Chambéry',0],['2027-01-09','Tours',1,'18h'],['2027-01-12','Mont-Blanc',0],
  ['2027-01-16','Neuilly-sur-Marne',1,'18h'],['2027-01-23','Épinal',0],['2027-01-26','Dunkerque',1,'20h'],['2027-01-30','Lyon',0],
  ['2027-02-02','Caen',1,'20h'],['2027-02-06','Valence',1,'18h'],['2027-02-13','Villard-de-Lans',0],['2027-02-16','Meudon',1,'20h'],
  ['2027-02-20','Morzine-Avoriaz',0],['2027-02-23','Cholet',1,'20h'],['2027-02-27','Strasbourg',0],['2027-03-06','Valenciennes',1,'18h']
@@ -450,7 +449,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const POS = {G:'Gardiens',D:'Défenseurs',A:'Attaquants'};
 const POS1 = {G:'Gardien',D:'Défenseur',A:'Attaquant'};
 const md = new Date(MATCH.date+'T12:00');
-const age = v => { if (typeof v === 'number') return v; const [d,m,y] = v.split('/').map(Number); let a = md.getFullYear()-y; if (md.getMonth()+1 < m || (md.getMonth()+1 === m && md.getDate() < d)) a--; return a; };
+const age = v => { if (typeof v === 'number') return v; if (!v) return null; const [d,m,y] = v.split('/').map(Number); let a = md.getFullYear()-y; if (md.getMonth()+1 < m || (md.getMonth()+1 === m && md.getDate() < d)) a--; return a; };
 
 $('advName').textContent = ADV.nom;
 $('tAdv').textContent = ADV.nom;
@@ -461,7 +460,7 @@ function roster(){
   const t = team;
   $('roster').innerHTML = ['G','D','A'].map(p => '<div class="pos">'+POS[p]+'</div>' +
     t.joueurs.filter(j => j[3]===p).sort((a,b)=>a[0]-b[0]).map(j =>
-      '<div class="pl"><div class="n">'+j[0]+'</div><div><b>'+esc(j[2])+'</b><small>'+esc(j[1])+'</small></div><div class="c">'+esc(j[5])+'<br>'+age(j[4])+' ans</div></div>').join('')
+      '<div class="pl"><div class="n">'+j[0]+'</div><div><b>'+esc(j[2])+'</b><small>'+esc(j[1])+'</small></div><div class="c">'+esc(j[5])+(age(j[4])!==null?'<br>'+age(j[4])+' ans':'')+'</div></div>').join('')
   ).join('') + (t.staff ? '<p class="staff">'+t.staff+'</p>' : '');
   $('statsLink').href = t.stats;
   $('statsLink').textContent = 'Stats de ' + t.nom + ' sur hockeyfrance.com';
@@ -483,12 +482,12 @@ $('rules').innerHTML = RULES.map(r => '<div class="card"><h3>'+r[0]+'</h3><p>'+r
 $('lex').innerHTML = LEX.map(l => '<dt>'+l[0]+'</dt><dd>'+l[1]+'</dd>').join('');
 
 /* avant-match */
-const avg = t => (t.joueurs.reduce((s,j)=>s+age(j[4]),0)/t.joueurs.length).toFixed(1).replace('.',',');
+const avg = t => { const a = t.joueurs.map(j=>age(j[4])).filter(x=>x!==null); return a.length ? (a.reduce((s,x)=>s+x,0)/a.length).toFixed(1).replace('.',',') : null; };
 const row = n => STAND.find(r => r[1] === n);
 const rn = row('Nantes'), ra = row(ADV.nom);
 $('coach').innerHTML = COACH.texte ? '<div class="coach"><div class="eyebrow" style="color:#fff">Le mot du coach</div><q>'+esc(COACH.texte)+'</q><div class="by">'+esc(COACH.auteur)+'</div></div>' : '';
 $('ranks').innerHTML = [[rn,'nan'],[ra,'adv']].map(([r,c]) => r ? '<div class="big '+c+'"><div class="m" style="font-weight:900">'+esc(r[1])+'</div><div class="v">'+r[0]+'<sup style="font-size:18px">e</sup></div><div class="l">'+r[7]+' pts en '+r[2]+' matchs<br>'+r[3]+' V · '+r[4]+' VP · '+r[5]+' DP · '+r[6]+' D</div></div>' : '').join('')
- + '<div class="big nan"><div class="v">'+avg(NAN)+'</div><div class="l">ans de moyenne d\'âge à Nantes</div></div><div class="big adv"><div class="v">'+avg(ADV)+'</div><div class="l">ans de moyenne d\'âge à '+esc(ADV.nom)+'</div></div>';
+ + (avg(NAN)!==null ? '<div class="big nan"><div class="v">'+avg(NAN)+'</div><div class="l">ans de moyenne d\'âge à Nantes</div></div>' : '') + (avg(ADV)!==null ? '<div class="big adv"><div class="v">'+avg(ADV)+'</div><div class="l">ans de moyenne d\'âge à '+esc(ADV.nom)+'</div></div>' : '');
 const badge = t => '<span class="f'+({V:'V',VP:'P',DP:'p',D:'D'})[t]+'" title="'+t+'">'+t+'</span>';
 const nanLast = NAN_RES.slice(-5);
 const advLast = ADV_RES.slice(-5);
@@ -496,7 +495,7 @@ $('forms').innerHTML = '<div class="card" style="margin-bottom:10px"><b class="m
  + '<div class="card"><b class="m">'+esc(ADV.nom)+'</b><div class="form">'+advLast.map(r=>badge(r[5])).join('')+'</div><p style="font-size:13px;margin:0">'+advLast.map(r=>(r[2]?'':'@ ')+r[1]+' '+r[3]+'-'+r[4]).join(' · ')+'</p></div>';
 const pmCard = (nom, d) => '<div class="card"><h3>'+esc(nom)+'</h3><span class="tag">Points forts</span><ul>'+d.plus.map(x=>'<li>'+x+'</li>').join('')+'</ul><span class="tag m">Points faibles</span><ul>'+d.moins.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';
 $('pm').innerHTML = pmCard('Nantes', PM.nan) + pmCard(ADV.nom, PM.adv);
-$('h2h').innerHTML = H2H.map(h => '<div class="res" style="grid-template-columns:88px minmax(0,1fr)"><div class="t" style="font-size:13px">'+h[0]+'</div><div><b class="m">'+h[1]+'</b><br><small style="color:var(--grey)">'+h[2]+'</small></div></div>').join('') + '<p style="font-size:14px;margin-top:10px">Premier duel de la saison ce soir, avant le match retour à Chambéry mercredi 23 décembre. L\'heure de la revanche ?</p>';
+$('h2h').innerHTML = H2H.map(h => '<div class="res" style="grid-template-columns:88px minmax(0,1fr)"><div class="t" style="font-size:13px">'+h[0]+'</div><div><b class="m">'+h[1]+'</b><br><small style="color:var(--grey)">'+h[2]+'</small></div></div>').join('') + '<p style="font-size:14px;margin-top:10px">Battus 2-1 à Tours le 12 décembre sur un but en supériorité à 35 secondes de la fin : ce soir, c\'est l\'heure de la revanche au Petit Port !</p>';
 $('nanRes').innerHTML = NAN_RES.slice().reverse().map(r => '<div class="res"><div class="t" style="font-size:13px">'+r[0]+'</div><div>'+(r[2]?'Nantes – '+r[1]:r[1]+' – Nantes')+'</div><div class="sc">'+(r[2]?r[3]+'-'+r[4]:r[4]+'-'+r[3])+' '+badge(r[5]).replace('<span','<span style="display:inline-grid;width:30px;height:24px;border-radius:5px;font-size:11px;place-items:center"')+'</div></div>').join('');
 $('stand').innerHTML = '<tr><th>#</th><th>Équipe</th><th>MJ</th><th>V</th><th>VP</th><th>DP</th><th>D</th><th>Pts</th></tr>' + STAND.map(r => '<tr class="'+(r[1]==='Nantes'?'me':r[1]===ADV.nom?'op':'')+'">'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('');
 $('maj').textContent = MAJ;
